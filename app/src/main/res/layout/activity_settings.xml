@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Settings Screen"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <EditText
+            android:id="@+id/edtUserName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="User name"
+            android:inputType="textPersonName" />
+
+        <Switch
+            android:id="@+id/switchDarkMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dark Mode"
+            android:layout_marginTop="15dp" />
+
+        <EditText
+            android:id="@+id/edtFontSize"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Font Size"
+            android:inputType="number" />
+
+        <Switch
+            android:id="@+id/switchNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Notifications"
+            android:layout_marginTop="15dp" />
+
+        <Button
+            android:id="@+id/btnSaveSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Settings"
+            android:layout_marginTop="15dp" />
+
+        <Button
+            android:id="@+id/btnLoadSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Load Settings" />
+
+        <Button
+            android:id="@+id/btnClearSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Clear Settings" />
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:layout_marginTop="15dp" />
+
+        <TextView
+            android:id="@+id/txtSettingsResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Settings result"
+            android:textSize="16sp"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
